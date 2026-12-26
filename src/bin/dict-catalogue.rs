@@ -2,7 +2,7 @@
 //!
 //! ```text
 //! cargo run -p rosie-dictionaries --release --bin dict-catalogue -- build \
-//!     [--src apps/dictionaries/catalogue.src.toml] [--out apps/dictionaries/catalogue.json] \
+//!     [--src catalogue.src.toml] [--out catalogue.json] \
 //!     [--cache DIR] [--only id,id] [--jobs N] [--report FILE.md]
 //! ```
 //!
