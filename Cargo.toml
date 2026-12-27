@@ -1,6 +1,6 @@
 [package]
 name = "rosie-dictionaries"
-version = "0.1.5"
+version = "0.1.6"
 edition = "2021"
 license = "AGPL-3.0-or-later"
 repository = "https://github.com/tahuffman1s/rosie-dictionaries"
@@ -19,9 +19,9 @@ name = "dict-catalogue"
 path = "src/bin/dict-catalogue.rs"
 
 [dependencies]
-rosie-app = { git = "https://github.com/tahuffman1s/rosie-sdk", rev = "2141b4f5381c" }
-rosie-update = { git = "https://github.com/tahuffman1s/rosie-sdk", rev = "2141b4f5381c" }
-rosie-dict = { git = "https://github.com/tahuffman1s/rosie-sdk", rev = "2141b4f5381c" }
+rosie-app = { git = "https://github.com/tahuffman1s/rosie-sdk", rev = "c18d6b656720" }
+rosie-update = { git = "https://github.com/tahuffman1s/rosie-sdk", rev = "c18d6b656720" }
+rosie-dict = { git = "https://github.com/tahuffman1s/rosie-sdk", rev = "c18d6b656720" }
 ureq = { version = "2", default-features = false, features = ["tls"] }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
